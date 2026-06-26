@@ -1,0 +1,10 @@
+# colcon / ament build artifacts
+/build/
+/install/
+/log/
+
+# editor / OS cruft
+.vscode/
+*.swp
+*~
+.DS_Store

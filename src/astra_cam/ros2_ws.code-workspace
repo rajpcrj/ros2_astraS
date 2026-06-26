@@ -1,0 +1,9 @@
+{
+	"folders": [
+		{
+			"name": "ros2_ws",
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
